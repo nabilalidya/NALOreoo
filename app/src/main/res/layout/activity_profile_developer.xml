@@ -118,7 +118,7 @@
                     android:textSize="14sp"
                     android:textStyle="bold" />
 
-                <!-- FITUR BARU (PERTEMUAN 9): Tombol Bagikan Profil Developer -->
+                <!-- FITUR PERTEMUAN 9: Tombol Bagikan Profil Developer -->
                 <Button
                     android:id="@+id/btnShare"
                     android:layout_width="match_parent"
@@ -127,6 +127,55 @@
                     android:backgroundTint="#00A896"
                     android:text="Bagikan Profil Developer"
                     android:textColor="#FFFFFF" />
+
+                <!-- Pembatas -->
+                <View
+                    android:layout_width="match_parent"
+                    android:layout_height="1dp"
+                    android:layout_marginVertical="20dp"
+                    android:background="#E0E0E0" />
+
+                <!-- FITUR PERTEMUAN 14: Generate QR Code -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="QR Code Profil / Toko"
+                    android:textColor="#0F2851"
+                    android:textSize="14sp"
+                    android:textStyle="bold" />
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/edtQrInput"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:background="@drawable/bg_pastel_input"
+                    android:hint="Masukkan teks / link untuk QR"
+                    android:inputType="text"
+                    android:padding="12dp"
+                    android:textColor="#0F2851"
+                    android:textSize="14sp" />
+
+                <Button
+                    android:id="@+id/btnGenerateQr"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:backgroundTint="#0F2851"
+                    android:text="Generate QR Code"
+                    android:textColor="#FFFFFF" />
+
+                <ImageView
+                    android:id="@+id/ivQrCode"
+                    android:layout_width="220dp"
+                    android:layout_height="220dp"
+                    android:layout_gravity="center_horizontal"
+                    android:layout_marginTop="16dp"
+                    android:background="#F0F0F0"
+                    android:contentDescription="Generated QR Code"
+                    android:padding="8dp"
+                    android:scaleType="fitCenter"
+                    android:visibility="gone" />
 
             </LinearLayout>
 
