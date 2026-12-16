@@ -4,22 +4,24 @@
     android:layout_height="match_parent"
     android:gravity="center"
     android:orientation="vertical"
-    android:padding="32dp">
+    android:padding="28dp">
 
     <ImageView
         android:id="@+id/ivOnboardImage"
-        android:layout_width="140dp"
-        android:layout_height="140dp"
+        android:layout_width="160dp"
+        android:layout_height="160dp"
+        android:background="@drawable/bg_pastel_circle_badge"
+        android:padding="22dp"
         android:src="@drawable/ic_sellora_logo" />
 
     <TextView
         android:id="@+id/tvOnboardTitle"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginTop="32dp"
+        android:layout_marginTop="28dp"
         android:gravity="center"
         android:text="Kelola Produk Lebih Mudah"
-        android:textColor="#0F2851"
+        android:textColor="#132A52"
         android:textSize="22sp"
         android:textStyle="bold" />
 
@@ -30,8 +32,8 @@
         android:layout_marginTop="12dp"
         android:gravity="center"
         android:lineSpacingExtra="4dp"
-        android:text="Atur stok, harga, dan katalog produk toko online kamu dalam satu genggaman."
-        android:textColor="#64748B"
+        android:text="Atur stok, harga, dan katalog produk skincare kamu dalam satu genggaman."
+        android:textColor="#5C7399"
         android:textSize="14sp" />
 
 </LinearLayout>

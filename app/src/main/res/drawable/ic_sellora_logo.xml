@@ -1,15 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="120dp"
     android:height="120dp"
-    android:viewportWidth="100"
-    android:viewportHeight="100">
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- Lingkaran Pastel Luar -->
     <path
-        android:fillColor="#00A896"
-        android:pathData="M50,10 C27.9,10 10,27.9 10,50 C10,72.1 27.9,90 50,90 C72.1,90 90,72.1 90,50 C90,27.9 72.1,10 50,10 Z" />
+        android:fillColor="#DCEBFF"
+        android:pathData="M60,8 A52,52 0 1,1 59.9,8 Z" />
+
+    <!-- Lingkaran Putih Dalam -->
     <path
-        android:fillColor="#0F2851"
-        android:pathData="M35,35 C35,30 40,25 50,25 C60,25 65,30 65,35 C65,45 35,45 35,55 C35,65 45,70 55,70 C65,70 70,65 70,60"
-        android:strokeColor="#FFFFFF"
-        android:strokeWidth="5"
-        android:strokeLineCap="round" />
+        android:fillColor="#FFFFFF"
+        android:pathData="M60,16 A44,44 0 1,1 59.9,16 Z" />
+
+    <!-- Pipet Atas Serum (Soft Navy) -->
+    <path
+        android:fillColor="#132A52"
+        android:pathData="M54,24 C54,20.7 56.7,18 60,18 C63.3,18 66,20.7 66,24 L66,35 L54,35 Z" />
+
+    <!-- Leher Tutup Botol (Pastel Pink) -->
+    <path
+        android:fillColor="#F59BB4"
+        android:pathData="M50,35 L70,35 C71.7,35 73,36.3 73,38 L73,42 C73,43.7 71.7,45 70,45 L50,45 C48.3,45 47,43.7 47,42 L47,38 C47,36.3 48.3,35 50,35 Z" />
+
+    <!-- Badan Botol Serum (Pastel Mint & Sky Blue) -->
+    <path
+        android:fillColor="#7CC4FA"
+        android:pathData="M43,47 L77,47 C81.4,47 85,50.6 85,55 L85,86 C85,91.5 80.5,96 75,96 L45,96 C39.5,96 35,91.5 35,86 L35,55 C35,50.6 38.6,47 43,47 Z" />
+
+    <!-- Label Putih Tengah Botol -->
+    <path
+        android:fillColor="#FFF5F8"
+        android:pathData="M42,58 L78,58 L78,83 L42,83 Z" />
+
+    <!-- Hati / Sparkle Skincare di Tengah Label -->
+    <path
+        android:fillColor="#F27D9C"
+        android:pathData="M60,76 C60,76 50,69.5 50,64.5 C50,62 52,60 54.5,60 C56.5,60 58.5,61.2 60,63 C61.5,61.2 63.5,60 65.5,60 C68,60 70,62 70,64.5 C70,69.5 60,76 60,76 Z" />
+
+    <!-- Kilau Bintang Kecil Kiri Atas -->
+    <path
+        android:fillColor="#F6B93B"
+        android:pathData="M31,32 L33,37 L38,39 L33,41 L31,46 L29,41 L24,39 L29,37 Z" />
+
+    <!-- Kilau Bintang Kecil Kanan Bawah -->
+    <path
+        android:fillColor="#48C9B0"
+        android:pathData="M91,74 L92.5,77.5 L96,79 L92.5,80.5 L91,84 L89.5,80.5 L86,79 L89.5,77.5 Z" />
 </vector>

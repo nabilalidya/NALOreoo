@@ -36,6 +36,8 @@ class HomeFragment : Fragment() {
         val tvWelcomeUser = view.findViewById<TextView>(R.id.tvWelcomeUser)
         val lvTransaksiTerbaru = view.findViewById<ListView>(R.id.lvTransaksiTerbaru)
         val btnAddTransaksi = view.findViewById<MaterialButton>(R.id.btnAddTransaksi)
+        val btnBukaKeranjang = view.findViewById<MaterialButton>(R.id.btnBukaKeranjang)
+        val btnRiwayatPesanan = view.findViewById<MaterialButton>(R.id.btnRiwayatPesanan)
         val btnInfoSellora = view.findViewById<Button>(R.id.btnInfoSellora)
         val btnProfilDeveloper = view.findViewById<Button>(R.id.btnProfilDeveloper)
         val btnLogout = view.findViewById<Button>(R.id.btnLogout)
@@ -51,6 +53,14 @@ class HomeFragment : Fragment() {
 
         btnAddTransaksi?.setOnClickListener {
             showTransaksiFormDialog(existing = null)
+        }
+
+        btnBukaKeranjang?.setOnClickListener {
+            startActivity(Intent(requireContext(), CartActivity::class.java))
+        }
+
+        btnRiwayatPesanan?.setOnClickListener {
+            startActivity(Intent(requireContext(), OrderHistoryActivity::class.java))
         }
 
         lvTransaksiTerbaru?.setOnItemClickListener { _, _, position, _ ->

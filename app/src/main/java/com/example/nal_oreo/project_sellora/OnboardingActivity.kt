@@ -4,7 +4,6 @@ import android.content.Intent
 import android.graphics.Color
 import android.os.Bundle
 import android.view.LayoutInflater
-import android.view.View
 import android.view.ViewGroup
 import android.widget.ImageView
 import android.widget.LinearLayout
@@ -49,7 +48,7 @@ class OnboardingActivity : AppCompatActivity() {
         vpOnboarding.adapter = object : RecyclerView.Adapter<RecyclerView.ViewHolder>() {
             override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): RecyclerView.ViewHolder {
                 val v = LayoutInflater.from(parent.context)
-                    .inflate(R.layout.item_onboarding_sellora, parent, false)
+                    .inflate(R.layout.item_onboarding, parent, false)
                 return object : RecyclerView.ViewHolder(v) {}
             }
 

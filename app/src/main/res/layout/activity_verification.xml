@@ -3,70 +3,78 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="#121212"
+    android:background="@drawable/bg_pastel_page"
     android:fillViewport="true">
 
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:orientation="vertical"
-        android:padding="20dp">
+        android:padding="22dp">
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:text="Verifikasi Data Registrasi 🔍"
-            android:textColor="#FFFFFF"
-            android:textSize="20sp"
+            android:textColor="#132A52"
+            android:textSize="22sp"
             android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Pastikan seluruh data akun Sellora kamu sudah sesuai"
+            android:textColor="#5C7399"
+            android:textSize="12sp" />
 
         <com.google.android.material.card.MaterialCardView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="16dp"
-            app:cardBackgroundColor="#1E1E1E"
-            app:cardCornerRadius="16dp"
-            app:strokeColor="#2C2C2C"
-            app:strokeWidth="1dp">
+            android:layout_marginTop="18dp"
+            app:cardBackgroundColor="#FFFFFF"
+            app:cardCornerRadius="26dp"
+            app:cardElevation="3dp"
+            app:strokeColor="#D5E3FA"
+            app:strokeWidth="1.5dp">
 
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:orientation="vertical"
-                android:padding="16dp">
+                android:padding="20dp">
 
-                <TextView android:id="@+id/tvValNama" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#FFFFFF" android:textSize="14sp" />
-                <TextView android:id="@+id/tvValEmail" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:textColor="#FFFFFF" android:textSize="14sp" />
-                <TextView android:id="@+id/tvValTglLahir" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:textColor="#FFFFFF" android:textSize="14sp" />
-                <TextView android:id="@+id/tvValJK" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:textColor="#FFFFFF" android:textSize="14sp" />
-                <TextView android:id="@+id/tvValUsername" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:textColor="#FFFFFF" android:textSize="14sp" />
-                <TextView android:id="@+id/tvValPassword" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:textColor="#FFFFFF" android:textSize="14sp" />
-                <TextView android:id="@+id/tvValConfirmPassword" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:textColor="#FFFFFF" android:textSize="14sp" />
+                <TextView android:id="@+id/tvValNama" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="#132A52" android:textSize="14sp" android:textStyle="bold" />
+                <TextView android:id="@+id/tvValEmail" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:textColor="#2B4778" android:textSize="14sp" />
+                <TextView android:id="@+id/tvValTglLahir" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:textColor="#2B4778" android:textSize="14sp" />
+                <TextView android:id="@+id/tvValJK" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:textColor="#2B4778" android:textSize="14sp" />
+                <TextView android:id="@+id/tvValUsername" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:textColor="#2B4778" android:textSize="14sp" />
+                <TextView android:id="@+id/tvValPassword" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:textColor="#5C7399" android:textSize="14sp" />
+                <TextView android:id="@+id/tvValConfirmPassword" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:textColor="#5C7399" android:textSize="14sp" />
 
             </LinearLayout>
         </com.google.android.material.card.MaterialCardView>
 
-        <!-- Tombol Submit & Kembali -->
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btnSubmit"
+            style="@style/PastelButton"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="20dp"
-            android:backgroundTint="#00A896"
-            android:padding="12dp"
-            android:text="Submit"
+            android:layout_marginTop="22dp"
+            android:backgroundTint="#132A52"
+            android:text="Konfirmasi &amp; Daftar ✨"
             android:textColor="#FFFFFF"
             app:cornerRadius="24dp" />
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btnKembali"
+            style="@style/PastelButton"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="8dp"
-            android:backgroundTint="#8B0000"
-            android:padding="12dp"
-            android:text="Kembali"
-            android:textColor="#FFFFFF"
+            android:layout_marginTop="10dp"
+            android:backgroundTint="#FFE4EC"
+            android:text="Kembali Ubah Data"
+            android:textColor="#A63253"
             app:cornerRadius="24dp" />
 
     </LinearLayout>

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
-    <!-- IZIN INTERNET UNTUK WEBVIEW INFO SELLORA -->
+    <!-- IZIN INTERNET UNTUK WEBVIEW INFO SELLORA & SUPABASE -->
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
 
@@ -60,10 +60,38 @@
             android:name=".project_sellora.VerificationActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
+
+        <!-- 9. OnboardingActivity -->
         <activity
             android:name=".project_sellora.OnboardingActivity"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
+
+        <!-- 10. CartActivity -->
+        <activity
+            android:name=".project_sellora.CartActivity"
+            android:exported="false" />
+
+        <!-- 11. CheckoutActivity -->
+        <activity
+            android:name=".project_sellora.CheckoutActivity"
+            android:exported="false" />
+
+        <!-- 12. OrderHistoryActivity -->
+        <activity
+            android:name=".project_sellora.OrderHistoryActivity"
+            android:exported="false" />
+
+        <!-- 13. AddProductActivity (Camera Capture & Spinner) -->
+        <activity
+            android:name=".project_sellora.AddProductActivity"
+            android:exported="false" />
+
+        <!-- 14. ScanQrActivity (QR Scanner) -->
+        <activity
+            android:name=".project_sellora.ScanQrActivity"
+            android:exported="false" />
+
     </application>
 
 </manifest>

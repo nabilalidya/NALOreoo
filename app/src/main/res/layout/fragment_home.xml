@@ -3,7 +3,7 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@drawable/bg_home_gradient"
+    android:background="@drawable/bg_pastel_page"
     android:fillViewport="true">
 
     <LinearLayout
@@ -25,8 +25,8 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Selasa, 30 September"
-                    android:textColor="#64748B"
+                    android:text="Rabu, 16 Desember ✨"
+                    android:textColor="#5C7399"
                     android:textSize="12sp" />
 
                 <TextView
@@ -34,54 +34,68 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="2dp"
-                    android:text="Halo, Nabila 👋"
-                    android:textColor="#0F2851"
-                    android:textSize="20sp"
+                    android:text="Halo, Owner Nabila 👋"
+                    android:textColor="#132A52"
+                    android:textSize="21sp"
                     android:textStyle="bold" />
             </LinearLayout>
 
             <ImageView
-                android:layout_width="40dp"
-                android:layout_height="40dp"
+                android:layout_width="46dp"
+                android:layout_height="46dp"
                 android:layout_alignParentEnd="true"
                 android:layout_centerVertical="true"
+                android:background="@drawable/bg_pastel_circle_badge"
+                android:padding="6dp"
                 android:src="@drawable/ic_sellora_logo" />
         </RelativeLayout>
 
         <!-- Card Total Penjualan -->
-        <LinearLayout
+        <com.google.android.material.card.MaterialCardView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="20dp"
-            android:background="@drawable/bg_card_total_penjualan"
-            android:orientation="vertical"
-            android:padding="20dp">
+            app:cardBackgroundColor="#132A52"
+            app:cardCornerRadius="24dp"
+            app:cardElevation="4dp"
+            app:strokeColor="#2B4778"
+            app:strokeWidth="1.5dp">
 
-            <TextView
-                android:layout_width="wrap_content"
+            <LinearLayout
+                android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="Total Penjualan"
-                android:textColor="#CBD5E1"
-                android:textSize="12sp" />
+                android:orientation="vertical"
+                android:padding="22dp">
 
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="4dp"
-                android:text="Rp11.700.000"
-                android:textColor="#FFFFFF"
-                android:textSize="24sp"
-                android:textStyle="bold" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Total Omzet Toko Skincare"
+                    android:textColor="#CBD9F2"
+                    android:textSize="13sp" />
 
-            <TextView
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="6dp"
-                android:text="▲ +12,5% bulan ini"
-                android:textColor="#5EEAD4"
-                android:textSize="12sp"
-                android:textStyle="bold" />
-        </LinearLayout>
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="6dp"
+                    android:text="Rp 11.700.000"
+                    android:textColor="#FFFFFF"
+                    android:textSize="26sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:background="@drawable/bg_pastel_pill_mint"
+                    android:paddingHorizontal="12dp"
+                    android:paddingVertical="4dp"
+                    android:text="▲ +12,5% bulan ini"
+                    android:textColor="#132A52"
+                    android:textSize="11sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
 
         <!-- GridLayout Ringkasan Statistik (2x2) -->
         <GridLayout
@@ -91,17 +105,18 @@
             android:columnCount="2"
             android:rowCount="2">
 
+            <!-- Produk Terjual (Pastel Sky) -->
             <com.google.android.material.card.MaterialCardView
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_columnWeight="1"
                 android:layout_marginEnd="6dp"
                 android:layout_marginBottom="12dp"
-                app:cardBackgroundColor="#FFFFFF"
-                app:cardCornerRadius="12dp"
-                app:cardElevation="1dp"
-                app:strokeColor="#E2E8F0"
-                app:strokeWidth="1dp">
+                app:cardBackgroundColor="#E3F0FF"
+                app:cardCornerRadius="20dp"
+                app:cardElevation="0dp"
+                app:strokeColor="#CBD9F2"
+                app:strokeWidth="1.5dp">
 
                 <LinearLayout
                     android:layout_width="match_parent"
@@ -112,32 +127,34 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Produk Terjual"
-                        android:textColor="#64748B"
-                        android:textSize="12sp" />
+                        android:text="Skincare Terjual"
+                        android:textColor="#2B4778"
+                        android:textSize="12sp"
+                        android:textStyle="bold" />
 
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="4dp"
-                        android:text="324"
-                        android:textColor="#0F2851"
+                        android:text="324 pcs"
+                        android:textColor="#132A52"
                         android:textSize="20sp"
                         android:textStyle="bold" />
                 </LinearLayout>
             </com.google.android.material.card.MaterialCardView>
 
+            <!-- Transaksi (Pastel Lavender) -->
             <com.google.android.material.card.MaterialCardView
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_columnWeight="1"
                 android:layout_marginStart="6dp"
                 android:layout_marginBottom="12dp"
-                app:cardBackgroundColor="#FFFFFF"
-                app:cardCornerRadius="12dp"
-                app:cardElevation="1dp"
-                app:strokeColor="#E2E8F0"
-                app:strokeWidth="1dp">
+                app:cardBackgroundColor="#EDE9FE"
+                app:cardCornerRadius="20dp"
+                app:cardElevation="0dp"
+                app:strokeColor="#DDD6FE"
+                app:strokeWidth="1.5dp">
 
                 <LinearLayout
                     android:layout_width="match_parent"
@@ -148,31 +165,33 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Transaksi"
-                        android:textColor="#64748B"
-                        android:textSize="12sp" />
+                        android:text="Total Order"
+                        android:textColor="#2B4778"
+                        android:textSize="12sp"
+                        android:textStyle="bold" />
 
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="4dp"
                         android:text="156"
-                        android:textColor="#0F2851"
+                        android:textColor="#132A52"
                         android:textSize="20sp"
                         android:textStyle="bold" />
                 </LinearLayout>
             </com.google.android.material.card.MaterialCardView>
 
+            <!-- Pelanggan Aktif (Pastel Mint) -->
             <com.google.android.material.card.MaterialCardView
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_columnWeight="1"
                 android:layout_marginEnd="6dp"
-                app:cardBackgroundColor="#FFFFFF"
-                app:cardCornerRadius="12dp"
-                app:cardElevation="1dp"
-                app:strokeColor="#E2E8F0"
-                app:strokeWidth="1dp">
+                app:cardBackgroundColor="#DDF7F0"
+                app:cardCornerRadius="20dp"
+                app:cardElevation="0dp"
+                app:strokeColor="#BAE8DC"
+                app:strokeWidth="1.5dp">
 
                 <LinearLayout
                     android:layout_width="match_parent"
@@ -183,31 +202,33 @@
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Pelanggan Aktif"
-                        android:textColor="#64748B"
-                        android:textSize="12sp" />
+                        android:text="Pelanggan Setia"
+                        android:textColor="#1F6E63"
+                        android:textSize="12sp"
+                        android:textStyle="bold" />
 
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="4dp"
                         android:text="89"
-                        android:textColor="#00A896"
+                        android:textColor="#2BB6A3"
                         android:textSize="20sp"
                         android:textStyle="bold" />
                 </LinearLayout>
             </com.google.android.material.card.MaterialCardView>
 
+            <!-- Rating Toko (Pastel Pink) -->
             <com.google.android.material.card.MaterialCardView
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_columnWeight="1"
                 android:layout_marginStart="6dp"
-                app:cardBackgroundColor="#FFFFFF"
-                app:cardCornerRadius="12dp"
-                app:cardElevation="1dp"
-                app:strokeColor="#E2E8F0"
-                app:strokeWidth="1dp">
+                app:cardBackgroundColor="#FFE4EC"
+                app:cardCornerRadius="20dp"
+                app:cardElevation="0dp"
+                app:strokeColor="#FBCFE8"
+                app:strokeWidth="1.5dp">
 
                 <LinearLayout
                     android:layout_width="match_parent"
@@ -219,15 +240,16 @@
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:text="Rating Toko"
-                        android:textColor="#64748B"
-                        android:textSize="12sp" />
+                        android:textColor="#831843"
+                        android:textSize="12sp"
+                        android:textStyle="bold" />
 
                     <TextView
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginTop="4dp"
                         android:text="4.9 ★"
-                        android:textColor="#F59E0B"
+                        android:textColor="#F27D9C"
                         android:textSize="20sp"
                         android:textStyle="bold" />
                 </LinearLayout>
@@ -235,11 +257,43 @@
 
         </GridLayout>
 
+        <!-- Tombol Kasir Penjualan & Status Pesanan (Dipindah ke Atas agar Mudah Diakses Owner) -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:orientation="horizontal">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnBukaKeranjang"
+                style="@style/PastelButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="6dp"
+                android:layout_weight="1"
+                android:backgroundTint="#2BB6A3"
+                android:text="Kasir Penjualan 🧾"
+                android:textColor="#FFFFFF"
+                app:cornerRadius="22dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnRiwayatPesanan"
+                style="@style/PastelButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="6dp"
+                android:layout_weight="1"
+                android:backgroundTint="#132A52"
+                android:text="Rekap Order 📦"
+                android:textColor="#FFFFFF"
+                app:cornerRadius="22dp" />
+        </LinearLayout>
+
         <!-- Header & Tombol Tambah Transaksi -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="20dp"
+            android:layout_marginTop="22dp"
             android:gravity="center_vertical"
             android:orientation="horizontal">
 
@@ -247,66 +301,84 @@
                 android:layout_width="0dp"
                 android:layout_height="wrap_content"
                 android:layout_weight="1"
-                android:text="Transaksi Terbaru (Klik: Edit/Hapus)"
-                android:textColor="#0F2851"
+                android:text="Transaksi Terbaru (Ketuk: Edit/Hapus)"
+                android:textColor="#132A52"
                 android:textSize="14sp"
                 android:textStyle="bold" />
 
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/btnAddTransaksi"
                 android:layout_width="wrap_content"
-                android:layout_height="36dp"
-                android:backgroundTint="#00A896"
+                android:layout_height="38dp"
+                android:backgroundTint="#6C8EF2"
                 android:insetTop="0dp"
                 android:insetBottom="0dp"
                 android:text="+ Order"
+                android:textAllCaps="false"
                 android:textColor="#FFFFFF"
                 android:textSize="12sp"
-                app:cornerRadius="8dp" />
+                android:textStyle="bold"
+                app:cornerRadius="19dp" />
         </LinearLayout>
 
-        <ListView
-            android:id="@+id/lvTransaksiTerbaru"
+        <com.google.android.material.card.MaterialCardView
             android:layout_width="match_parent"
-            android:layout_height="185dp"
-            android:layout_marginTop="8dp"
-            android:divider="#E2E8F0"
-            android:dividerHeight="1dp"
-            android:nestedScrollingEnabled="true" />
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            app:cardBackgroundColor="#FFFFFF"
+            app:cardCornerRadius="22dp"
+            app:cardElevation="2dp"
+            app:strokeColor="#D5E3FA"
+            app:strokeWidth="1.5dp">
+
+            <ListView
+                android:id="@+id/lvTransaksiTerbaru"
+                android:layout_width="match_parent"
+                android:layout_height="190dp"
+                android:divider="#EBF4FF"
+                android:dividerHeight="1dp"
+                android:nestedScrollingEnabled="true"
+                android:padding="6dp" />
+        </com.google.android.material.card.MaterialCardView>
 
         <!-- Action Buttons -->
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btnInfoSellora"
+            style="@style/PastelButton"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="16dp"
-            android:backgroundTint="#00A896"
-            android:padding="12dp"
-            android:text="Info Sellora"
-            android:textColor="#FFFFFF"
-            app:cornerRadius="10dp" />
+            android:layout_marginTop="18dp"
+            android:backgroundTint="#E3F0FF"
+            android:text="Info Brand Sellora ✨"
+            android:textColor="#132A52"
+            app:cornerRadius="22dp"
+            app:strokeColor="#CBD9F2"
+            app:strokeWidth="1.5dp" />
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btnProfilDeveloper"
+            style="@style/PastelButton"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="8dp"
-            android:backgroundTint="#0F2851"
-            android:padding="12dp"
-            android:text="Profil Developer"
+            android:layout_marginTop="10dp"
+            android:backgroundTint="#132A52"
+            android:text="Profil Owner &amp; Developer 👩‍💻"
             android:textColor="#FFFFFF"
-            app:cornerRadius="10dp" />
+            app:cornerRadius="22dp" />
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btnLogout"
+            style="@style/PastelButton"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="8dp"
-            android:backgroundTint="#EF4444"
-            android:padding="12dp"
-            android:text="Logout"
-            android:textColor="#FFFFFF"
-            app:cornerRadius="10dp" />
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="12dp"
+            android:backgroundTint="#FFE4EC"
+            android:text="Keluar Akun (Logout)"
+            android:textColor="#F27D9C"
+            app:cornerRadius="22dp"
+            app:strokeColor="#FBCFE8"
+            app:strokeWidth="1.5dp" />
 
     </LinearLayout>
 </ScrollView>

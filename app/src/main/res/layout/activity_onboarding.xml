@@ -11,10 +11,12 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_alignParentEnd="true"
-        android:padding="8dp"
+        android:background="@drawable/bg_pastel_input"
+        android:paddingHorizontal="14dp"
+        android:paddingVertical="6dp"
         android:text="Lewati"
-        android:textColor="#64748B"
-        android:textSize="14sp"
+        android:textColor="#2B4778"
+        android:textSize="13sp"
         android:textStyle="bold" />
 
     <androidx.viewpager2.widget.ViewPager2
@@ -42,13 +44,13 @@
 
         <com.google.android.material.button.MaterialButton
             android:id="@+id/btnNextOnboard"
+            style="@style/PastelButton"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:backgroundTint="#0F2851"
-            android:padding="14dp"
+            android:backgroundTint="#132A52"
             android:text="Selanjutnya"
             android:textColor="#FFFFFF"
-            app:cornerRadius="12dp" />
+            app:cornerRadius="24dp" />
     </LinearLayout>
 
 </RelativeLayout>
